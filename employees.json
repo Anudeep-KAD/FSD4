@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1772980496633,
+    "name": "Naveen",
+    "position": "Software engineer",
+    "salary": 40000
+  },
+  {
+    "id": 1772980560217,
+    "name": "Govardhan",
+    "position": "Data Engineer",
+    "salary": 50000
+  }
+]
